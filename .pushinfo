@@ -1,0 +1,8 @@
+{
+  "name": "AuthNexus-OAuth",
+  "original_name": "small-oauth",
+  "type": "authentication",
+  "stack": "Express 4.x, Passport.js, MongoDB, Mongoose",
+  "year": "2023",
+  "description": "Полнофункциональная OAuth система с Discord авторизацией и MongoDB"
+}
